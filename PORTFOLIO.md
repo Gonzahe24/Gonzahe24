@@ -10,7 +10,7 @@ El objetivo era comparar un cambio de asignación de equipos sin afectar partida
 
 ## Analítica de videojuegos
 
-El prototipo permite consultar estadísticas con lenguaje natural y reúne trabajo en Python, Flask y PostgreSQL. La demostración autónoma con datos de ejemplo todavía no está disponible.
+El prototipo permite consultar estadísticas con lenguaje natural y reúne trabajo en Python, Flask y PostgreSQL. Como muestra independiente, [Analítica de soporte con SQLite](demos/analitica-soporte/) incluye código ejecutable y pruebas con tickets ficticios, sin acceso a ese proyecto ni a datos reales.
 
 ## Operación y soporte técnico
 
