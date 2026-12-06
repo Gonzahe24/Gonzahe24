@@ -11,3 +11,5 @@ Desarrollador autodidacta de Buenos Aires, Argentina. Trabajo con C++, Python y 
 **Tecnologías:** C++, C, Python, SQL, PostgreSQL, Git, CMake, Linux y Windows.
 
 Busco oportunidades iniciales en **sistemas, soporte técnico, QA, automatización y desarrollo**.
+
+[Ver casos de trabajo](PORTFOLIO.md)
